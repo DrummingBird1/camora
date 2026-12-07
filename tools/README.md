@@ -11,5 +11,6 @@ Plain Node scripts, no dependencies (Node 18+), and one Python script that needs
 | `i18n/build.js` | Writes `strings.xml` for all 8 languages from `i18n/catalog.js`, the single source of every user-visible string. |
 | `brand/build-site.js` | Builds the website in `site/` from `assets/brand/brand.json`, the screenshots and `docs/PRIVACY.md` (English) and `docs/PRIVACY.he.md` (Hebrew). |
 | `brand/render.js` | Renders the logo, app icon, banner and store graphics in `assets/` from the SVG sources in `assets/brand/`. |
+| `readme/readme.js` | Writes `README.md` and `docs/readme/README.<lang>.md` for all 8 languages from one template. Edit the template, not the generated files. |
 
 Keep tools dependency-free and print a usage line when called without arguments.
