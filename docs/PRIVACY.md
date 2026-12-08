@@ -1,6 +1,6 @@
 # Camora privacy policy
 
-Last updated: 2026-11-12
+Last updated: 2026-12-08
 
 Contact: Solvaris2@gmail.com
 
@@ -35,6 +35,17 @@ Uninstalling the app deletes all of this, except recordings you saved to the gal
 - **Chromecast:** casting uses Google Play services. Google's privacy policy applies to that part: https://policies.google.com/privacy. The F-Droid build (foss) has no Chromecast support and no Google code at all.
 - **Feedback (only when you ask):** "Send feedback" in Settings opens your email app with a report attached: app and Android version, phone model, the last crash and the app's own recent log. Camera addresses, passwords and stream keys are removed from it, and you can read it before you send. Nothing is sent unless you press Send.
 - Nothing else is sent to the developer.
+
+## The website
+
+This section is about the Camora website, not the app. The website counts visits with Cloudflare Web
+Analytics. It sets no cookies. When you open a page, your browser loads a small script from Cloudflare
+and sends it information about the page view, such as the page address, the referring page, your browser
+and operating system, and page load times. Cloudflare processes it under its privacy policy:
+https://www.cloudflare.com/privacypolicy/
+
+This also applies when you open this policy from the app.
+The app itself still has no analytics.
 
 ## Children
 
