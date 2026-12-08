@@ -13,7 +13,7 @@
 
 Camora turns an Android phone into a small video hub for your own cameras: watch IP cameras and HDMI capture cards, record them, get motion alerts, and put them on any screen in the house. No account, no ads, no tracking.
 
-_Camora was built with the help of AI and tested by the developer._
+_Camora was built with the help of AI and reviewed by the developer._
 
 <p align="center">
   <img src="assets/store/screenshots/en-1-cameras.png" width="23%" alt="">
