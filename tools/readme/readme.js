@@ -25,6 +25,7 @@ const T = {
   en: {
     tagline: brand.tagline_en,
     intro: 'Camora turns an Android phone into a small video hub for your own cameras: watch IP cameras and HDMI capture cards, record them, get motion alerts, and put them on any screen in the house. No account, no ads, no tracking.',
+    aiNote: 'Camora was built with the help of AI and reviewed by the developer.',
     features: 'Features',
     f: [
       ['📷', 'IP cameras', 'RTSP over TCP or UDP, ONVIF discovery, automatic reconnect. Passwords are encrypted on the phone.'],
@@ -73,6 +74,7 @@ const T = {
   he: {
     tagline: brand.tagline_he,
     intro: 'Camora הופכת טלפון אנדרואיד למרכז וידאו קטן למצלמות שלך: צפייה במצלמות IP ובכרטיסי לכידה HDMI, הקלטה, התראות תנועה, ושידור לכל מסך בבית. בלי חשבון, בלי פרסומות ובלי מעקב.',
+    aiNote: 'Camora נבנתה בעזרת AI ונסקרה בידי המפתח.',
     features: 'יכולות',
     f: [
       ['📷', 'מצלמות IP', 'RTSP ב-TCP או UDP, חיפוש ONVIF, התחברות מחדש אוטומטית. הסיסמאות מוצפנות בטלפון.'],
@@ -121,6 +123,7 @@ const T = {
   ar: {
     tagline: 'كاميراتك وبطاقة الالتقاط، مسجلة وعلى كل شاشة.',
     intro: 'يحوّل Camora هاتف أندرويد إلى مركز فيديو صغير لكاميراتك: شاهد كاميرات IP وبطاقات التقاط HDMI، وسجّلها، واحصل على تنبيهات الحركة، واعرضها على أي شاشة في المنزل. بلا حساب ولا إعلانات ولا تتبع.',
+    aiNote: 'تم بناء Camora بمساعدة الذكاء الاصطناعي ومراجعته من قِبل المطوّر.',
     features: 'الميزات',
     f: [
       ['📷', 'كاميرات IP', 'RTSP عبر TCP أو UDP، اكتشاف ONVIF، إعادة اتصال تلقائية. كلمات المرور مشفرة على الهاتف.'],
@@ -169,6 +172,7 @@ const T = {
   ru: {
     tagline: 'Ваши камеры и карта захвата: запись и любой экран.',
     intro: 'Camora превращает телефон на Android в небольшой видеоцентр для ваших камер: смотрите IP-камеры и HDMI-карты захвата, записывайте их, получайте уведомления о движении и выводите на любой экран дома. Без аккаунта, рекламы и слежки.',
+    aiNote: 'Camora создана с помощью ИИ и прошла ревью разработчика.',
     features: 'Возможности',
     f: [
       ['📷', 'IP-камеры', 'RTSP по TCP или UDP, поиск ONVIF, автоматическое переподключение. Пароли шифруются на телефоне.'],
@@ -217,6 +221,7 @@ const T = {
   es: {
     tagline: 'Tus cámaras y tu capturadora, grabadas y en cualquier pantalla.',
     intro: 'Camora convierte un teléfono Android en un pequeño centro de vídeo para tus cámaras: mira cámaras IP y capturadoras HDMI, grábalas, recibe avisos de movimiento y llévalas a cualquier pantalla de casa. Sin cuenta, sin anuncios, sin rastreo.',
+    aiNote: 'Camora se creó con ayuda de IA y la revisó el desarrollador.',
     features: 'Funciones',
     f: [
       ['📷', 'Cámaras IP', 'RTSP por TCP o UDP, búsqueda ONVIF, reconexión automática. Las contraseñas se cifran en el teléfono.'],
@@ -265,6 +270,7 @@ const T = {
   fr: {
     tagline: 'Vos caméras et votre carte de capture, enregistrées et sur tous les écrans.',
     intro: 'Camora transforme un téléphone Android en petit centre vidéo pour vos caméras : regardez vos caméras IP et cartes de capture HDMI, enregistrez-les, recevez des alertes de mouvement et diffusez-les sur n’importe quel écran de la maison. Sans compte, sans pub, sans pistage.',
+    aiNote: 'Camora a été créée avec l’aide de l’IA et relue par le développeur.',
     features: 'Fonctionnalités',
     f: [
       ['📷', 'Caméras IP', 'RTSP en TCP ou UDP, découverte ONVIF, reconnexion automatique. Mots de passe chiffrés sur le téléphone.'],
@@ -313,6 +319,7 @@ const T = {
   de: {
     tagline: 'Deine Kameras und deine Capture-Karte, aufgenommen und auf jedem Bildschirm.',
     intro: 'Camora macht aus einem Android-Handy eine kleine Videozentrale für deine Kameras: IP-Kameras und HDMI-Capture-Karten ansehen, aufnehmen, bei Bewegung benachrichtigt werden und alles auf jeden Bildschirm im Haus bringen. Ohne Konto, ohne Werbung, ohne Tracking.',
+    aiNote: 'Camora wurde mit Hilfe von KI entwickelt und vom Entwickler geprüft.',
     features: 'Funktionen',
     f: [
       ['📷', 'IP-Kameras', 'RTSP über TCP oder UDP, ONVIF-Suche, automatische Wiederverbindung. Passwörter werden auf dem Handy verschlüsselt.'],
@@ -361,6 +368,7 @@ const T = {
   pt: {
     tagline: 'Suas câmeras e sua placa de captura, gravadas e em qualquer tela.',
     intro: 'Camora transforma um celular Android em uma pequena central de vídeo para suas câmeras: assista câmeras IP e placas de captura HDMI, grave, receba alertas de movimento e leve tudo para qualquer tela da casa. Sem conta, sem anúncios, sem rastreamento.',
+    aiNote: 'Camora foi criado com a ajuda de IA e revisado pelo desenvolvedor.',
     features: 'Recursos',
     f: [
       ['📷', 'Câmeras IP', 'RTSP por TCP ou UDP, busca ONVIF, reconexão automática. Senhas criptografadas no celular.'],
@@ -443,6 +451,8 @@ ${langLinks}
 </div>
 
 ${dirOpen}${t.intro}
+
+_${t.aiNote}_
 
 <p align="center">
   ${screens}

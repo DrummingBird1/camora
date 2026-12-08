@@ -20,3 +20,4 @@
 <p><b>Private by design</b></p>
 <p>Everything stays on your network. No account, no analytics, no ads. Free and open source under the Apache 2.0 license, in 8 languages.</p>
 <p>This F-Droid build has no Chromecast support, because Google's Cast library is not free software. The Google Play and GitHub builds include it.</p>
+<p>Camora was built with the help of AI and reviewed by the developer.</p>

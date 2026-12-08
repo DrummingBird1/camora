@@ -15,6 +15,8 @@
 
 يحوّل Camora هاتف أندرويد إلى مركز فيديو صغير لكاميراتك: شاهد كاميرات IP وبطاقات التقاط HDMI، وسجّلها، واحصل على تنبيهات الحركة، واعرضها على أي شاشة في المنزل. بلا حساب ولا إعلانات ولا تتبع.
 
+_تم بناء Camora بمساعدة الذكاء الاصطناعي ومراجعته من قِبل المطوّر._
+
 <p align="center">
   <img src="../../assets/store/screenshots/he-1-cameras.png" width="23%" alt="">
   <img src="../../assets/store/screenshots/he-2-stream.png" width="23%" alt="">
