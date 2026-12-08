@@ -13,6 +13,8 @@
 
 Camora transforme un téléphone Android en petit centre vidéo pour vos caméras : regardez vos caméras IP et cartes de capture HDMI, enregistrez-les, recevez des alertes de mouvement et diffusez-les sur n’importe quel écran de la maison. Sans compte, sans pub, sans pistage.
 
+_Camora a été créée avec l’aide de l’IA et testée par le développeur._
+
 <p align="center">
   <img src="../../assets/store/screenshots/en-1-cameras.png" width="23%" alt="">
   <img src="../../assets/store/screenshots/en-2-stream.png" width="23%" alt="">

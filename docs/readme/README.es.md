@@ -13,6 +13,8 @@
 
 Camora convierte un teléfono Android en un pequeño centro de vídeo para tus cámaras: mira cámaras IP y capturadoras HDMI, grábalas, recibe avisos de movimiento y llévalas a cualquier pantalla de casa. Sin cuenta, sin anuncios, sin rastreo.
 
+_Camora se creó con ayuda de IA y la probó el desarrollador._
+
 <p align="center">
   <img src="../../assets/store/screenshots/en-1-cameras.png" width="23%" alt="">
   <img src="../../assets/store/screenshots/en-2-stream.png" width="23%" alt="">

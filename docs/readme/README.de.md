@@ -13,6 +13,8 @@
 
 Camora macht aus einem Android-Handy eine kleine Videozentrale für deine Kameras: IP-Kameras und HDMI-Capture-Karten ansehen, aufnehmen, bei Bewegung benachrichtigt werden und alles auf jeden Bildschirm im Haus bringen. Ohne Konto, ohne Werbung, ohne Tracking.
 
+_Camora wurde mit Hilfe von KI entwickelt und vom Entwickler getestet._
+
 <p align="center">
   <img src="../../assets/store/screenshots/en-1-cameras.png" width="23%" alt="">
   <img src="../../assets/store/screenshots/en-2-stream.png" width="23%" alt="">

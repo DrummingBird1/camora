@@ -15,6 +15,8 @@
 
 Camora הופכת טלפון אנדרואיד למרכז וידאו קטן למצלמות שלך: צפייה במצלמות IP ובכרטיסי לכידה HDMI, הקלטה, התראות תנועה, ושידור לכל מסך בבית. בלי חשבון, בלי פרסומות ובלי מעקב.
 
+_Camora נבנתה בעזרת AI ונבדקה בידי המפתח._
+
 <p align="center">
   <img src="../../assets/store/screenshots/he-1-cameras.png" width="23%" alt="">
   <img src="../../assets/store/screenshots/he-2-stream.png" width="23%" alt="">
