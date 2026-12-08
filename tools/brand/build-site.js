@@ -89,6 +89,14 @@ table{border-collapse:collapse;width:100%;margin:12px 0}td,th{border:1px solid #
 .donate{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}.support{margin:40px 0}
 footer{margin-top:56px;color:var(--muted);font-size:14px}`;
 
+// Cloudflare Web Analytics for the website only (no cookies). The site token is public, it is part of every page.
+// Leave "cf_analytics_token" in brand.json empty to build the site without any measurement.
+const token = String(brand.cf_analytics_token || '').trim();
+if (token && !/^[0-9a-f]{32}$/i.test(token)) throw new Error('cf_analytics_token must be 32 hex characters');
+const analytics = token
+  ? `\n<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${token}"}'></script>`
+  : '';
+
 function page({ lang, dir, title, body, base }) {
   const other = lang === 'he' ? { href: `${base}index.html`, label: 'English' } : { href: `${base}he/index.html`, label: 'עברית' };
   const t = lang === 'he' ? { home: 'בית', privacy: 'פרטיות' } : { home: 'Home', privacy: 'Privacy' };
@@ -104,7 +112,7 @@ function page({ lang, dir, title, body, base }) {
 <nav><a href="${home}">${t.home}</a><a href="${priv}">${t.privacy}</a><a href="${other.href}">${other.label}</a></nav></header>
 ${body}
 <footer>© ${new Date().getFullYear()} ${esc(brand.name)}</footer>
-</main></body></html>
+</main>${analytics}</body></html>
 `;
 }
 
