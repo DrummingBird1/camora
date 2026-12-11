@@ -40,6 +40,7 @@ const T = {
     screens: 'Screenshots',
     get: 'Get Camora',
     getText: 'Coming soon to Google Play. Until then you can build it from source (below).',
+    apk: '**[Download the APK (direct, not Google Play)](https://github.com/DrummingBird1/camora/releases/download/v1.0.0/camora-1.0.0.apk)** — version 1.0.0, from [GitHub Releases](https://github.com/DrummingBird1/camora/releases/tag/v1.0.0). Allow installing from unknown sources on your device first.',
     play: 'Google Play: coming soon',
     stream: 'Watching on other screens',
     streamRows: [
@@ -89,6 +90,7 @@ const T = {
     screens: 'צילומי מסך',
     get: 'הורדה',
     getText: 'בקרוב ב-Google Play. עד אז אפשר לבנות מהקוד (למטה).',
+    apk: '**[הורדת APK ישירה (לא מ-Google Play)](https://github.com/DrummingBird1/camora/releases/download/v1.0.0/camora-1.0.0.apk)** — גרסה 1.0.0, מתוך [GitHub Releases](https://github.com/DrummingBird1/camora/releases/tag/v1.0.0). יש לאשר קודם במכשיר התקנה ממקור לא מוכר.',
     play: 'Google Play: בקרוב',
     stream: 'צפייה במסכים אחרים',
     streamRows: [
@@ -138,6 +140,7 @@ const T = {
     screens: 'لقطات الشاشة',
     get: 'الحصول على Camora',
     getText: 'قريبًا على Google Play. حتى ذلك الحين يمكنك بناؤه من المصدر (أدناه).',
+    apk: '**[تنزيل APK مباشرة (ليس من Google Play)](https://github.com/DrummingBird1/camora/releases/download/v1.0.0/camora-1.0.0.apk)** — الإصدار 1.0.0 من [GitHub Releases](https://github.com/DrummingBird1/camora/releases/tag/v1.0.0). اسمح أولًا بالتثبيت من مصادر غير معروفة على جهازك.',
     play: 'Google Play: قريبًا',
     stream: 'المشاهدة على شاشات أخرى',
     streamRows: [
@@ -187,6 +190,7 @@ const T = {
     screens: 'Скриншоты',
     get: 'Установка',
     getText: 'Скоро в Google Play. А пока можно собрать из исходников (ниже).',
+    apk: '**[Скачать APK напрямую (не из Google Play)](https://github.com/DrummingBird1/camora/releases/download/v1.0.0/camora-1.0.0.apk)** — версия 1.0.0, из [GitHub Releases](https://github.com/DrummingBird1/camora/releases/tag/v1.0.0). Сначала разрешите на устройстве установку из неизвестных источников.',
     play: 'Google Play: скоро',
     stream: 'Просмотр на других экранах',
     streamRows: [
@@ -236,6 +240,7 @@ const T = {
     screens: 'Capturas',
     get: 'Descargar',
     getText: 'Pronto en Google Play. Mientras tanto puedes compilarla desde el código (abajo).',
+    apk: '**[Descargar el APK (directo, no Google Play)](https://github.com/DrummingBird1/camora/releases/download/v1.0.0/camora-1.0.0.apk)** — versión 1.0.0, desde [GitHub Releases](https://github.com/DrummingBird1/camora/releases/tag/v1.0.0). Primero permite instalar desde fuentes desconocidas en tu dispositivo.',
     play: 'Google Play: próximamente',
     stream: 'Ver en otras pantallas',
     streamRows: [
@@ -285,6 +290,7 @@ const T = {
     screens: 'Captures d’écran',
     get: 'Obtenir Camora',
     getText: 'Bientôt sur Google Play. En attendant, vous pouvez la compiler depuis les sources (ci-dessous).',
+    apk: '**[Télécharger l\'APK (direct, pas Google Play)](https://github.com/DrummingBird1/camora/releases/download/v1.0.0/camora-1.0.0.apk)** — version 1.0.0, depuis [GitHub Releases](https://github.com/DrummingBird1/camora/releases/tag/v1.0.0). Autorisez d\'abord l\'installation depuis des sources inconnues sur votre appareil.',
     play: 'Google Play : bientôt',
     stream: 'Regarder sur d’autres écrans',
     streamRows: [
@@ -334,6 +340,7 @@ const T = {
     screens: 'Screenshots',
     get: 'Camora holen',
     getText: 'Bald bei Google Play. Bis dahin kannst du sie aus dem Quellcode bauen (unten).',
+    apk: '**[APK herunterladen (direkt, nicht Google Play)](https://github.com/DrummingBird1/camora/releases/download/v1.0.0/camora-1.0.0.apk)** — Version 1.0.0, von [GitHub Releases](https://github.com/DrummingBird1/camora/releases/tag/v1.0.0). Erlaube zuerst auf deinem Gerät die Installation aus unbekannten Quellen.',
     play: 'Google Play: bald',
     stream: 'Auf anderen Bildschirmen ansehen',
     streamRows: [
@@ -383,6 +390,7 @@ const T = {
     screens: 'Capturas de tela',
     get: 'Baixar',
     getText: 'Em breve no Google Play. Até lá você pode compilar a partir do código (abaixo).',
+    apk: '**[Baixar o APK (direto, não Google Play)](https://github.com/DrummingBird1/camora/releases/download/v1.0.0/camora-1.0.0.apk)** — versão 1.0.0, do [GitHub Releases](https://github.com/DrummingBird1/camora/releases/tag/v1.0.0). Permita antes a instalação de fontes desconhecidas no seu dispositivo.',
     play: 'Google Play: em breve',
     stream: 'Assistir em outras telas',
     streamRows: [
@@ -467,6 +475,8 @@ ${feats}
 ## 📥 ${t.get}
 
 ${t.getText}
+
+${t.apk}
 
 **${t.website}:** ${site}
 

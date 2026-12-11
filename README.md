@@ -39,6 +39,8 @@ _Camora was built with the help of AI and reviewed by the developer._
 
 Coming soon to Google Play. Until then you can build it from source (below).
 
+**[Download the APK (direct, not Google Play)](https://github.com/DrummingBird1/camora/releases/download/v1.0.0/camora-1.0.0.apk)** — version 1.0.0, from [GitHub Releases](https://github.com/DrummingBird1/camora/releases/tag/v1.0.0). Allow installing from unknown sources on your device first.
+
 **Website:** https://drummingbird1.github.io/camora/
 
 ## 📺 Watching on other screens
