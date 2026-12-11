@@ -82,6 +82,7 @@ header{display:flex;align-items:center;gap:14px;justify-content:space-between;fl
 .logo img{width:44px;height:44px;border-radius:12px}nav a{margin-inline-start:16px;text-decoration:none}
 .hero{padding:56px 0 24px}.hero h1{font-size:44px;line-height:1.15;margin:0 0 12px}.hero p{color:var(--muted);font-size:20px;margin:0 0 28px}
 .btn{display:inline-block;background:var(--accent);color:#1B1B22;padding:12px 22px;border-radius:12px;font-weight:600;text-decoration:none}
+.note{color:var(--muted);font-size:14px;margin:14px 0 0}.hero p.note{font-size:14px;margin:14px 0 0}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:40px 0}
 .card{background:var(--card);border-radius:16px;padding:20px}.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0;color:var(--muted)}
 .shots{display:flex;gap:14px;overflow-x:auto;padding-bottom:8px}.shots img{height:420px;border-radius:18px}
@@ -135,6 +136,10 @@ const features = {
   ],
 };
 
+const RELEASE_URL = 'https://github.com/DrummingBird1/camora/releases/tag/v1.0.0';
+const APK_URL = 'https://github.com/DrummingBird1/camora/releases/download/v1.0.0/camora-1.0.0.apk';
+const CHECKSUMS_URL = 'https://github.com/DrummingBird1/camora/releases/download/v1.0.0/SHA256SUMS.txt';
+
 function landing(lang) {
   const he = lang === 'he';
   const base = he ? '../' : '';
@@ -142,7 +147,8 @@ function landing(lang) {
   const body = `
 <section class="hero"><h1>${esc(he ? brand.tagline_he : brand.tagline_en)}</h1>
 <p>${he ? 'אפליקציית Android לצפייה, הקלטה ושידור. בלי חשבון, בלי פרסומות, הכל נשאר אצלך.' : 'An Android app to watch, record and stream. No account, no ads, everything stays on your devices.'}</p>
-<a class="btn" href="#">${he ? 'בקרוב ב-Google Play' : 'Coming soon to Google Play'}</a></section>
+<a class="btn" href="${APK_URL}">${he ? 'הורדת APK ישירה (Android)' : 'Download APK (direct, Android)'}</a>
+<p class="note">${he ? 'התקנה ישירה מגיטהב, לא מ-Google Play (שם זה עוד לא זמין). כדי להתקין, יש לאשר במכשיר התקנה ממקור לא מוכר. גרסה 1.0.0, אפשר לאמת את הקובץ מול' : 'Direct install from GitHub, not from Google Play (not available there yet). To install, allow installing from unknown sources on your device. Version 1.0.0; you can verify the file against'} <a href="${CHECKSUMS_URL}">SHA256SUMS</a> · <a href="${RELEASE_URL}">${he ? 'כל הקבצים והגרסאות' : 'all files and versions'}</a>.</p></section>
 ${shotsHtml ? `<div class="shots">${shotsHtml}</div>` : ''}
 <section class="grid">${features[lang].map(([t, d]) => `<div class="card"><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('')}</section>
 ${(brand.donate || []).length ? `<section class="support"><h2>${he ? 'תמיכה בפרויקט' : 'Support the project'}</h2>
