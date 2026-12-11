@@ -39,6 +39,8 @@ _Camora создана с помощью ИИ и прошла ревью раз�
 
 Скоро в Google Play. А пока можно собрать из исходников (ниже).
 
+**[Скачать APK напрямую (не из Google Play)](https://github.com/DrummingBird1/camora/releases/download/v1.0.0/camora-1.0.0.apk)** — версия 1.0.0, из [GitHub Releases](https://github.com/DrummingBird1/camora/releases/tag/v1.0.0). Сначала разрешите на устройстве установку из неизвестных источников.
+
 **Сайт:** https://drummingbird1.github.io/camora/
 
 ## 📺 Просмотр на других экранах

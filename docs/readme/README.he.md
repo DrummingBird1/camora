@@ -41,6 +41,8 @@ _Camora נבנתה בעזרת AI ונסקרה בידי המפתח._
 
 בקרוב ב-Google Play. עד אז אפשר לבנות מהקוד (למטה).
 
+**[הורדת APK ישירה (לא מ-Google Play)](https://github.com/DrummingBird1/camora/releases/download/v1.0.0/camora-1.0.0.apk)** — גרסה 1.0.0, מתוך [GitHub Releases](https://github.com/DrummingBird1/camora/releases/tag/v1.0.0). יש לאשר קודם במכשיר התקנה ממקור לא מוכר.
+
 **אתר:** https://drummingbird1.github.io/camora/
 
 ## 📺 צפייה במסכים אחרים
