@@ -58,7 +58,7 @@ Android 8.0 o posterior. La capturadora necesita USB OTG. Para grabaciones larga
 
 ## 🛠️ Compilar desde el código
 
-Necesitas JDK 17+ y Android SDK 36.
+Necesitas JDK 17+ y Android SDK 37.1.
 
 ```bash
 git clone https://github.com/DrummingBird1/camora.git

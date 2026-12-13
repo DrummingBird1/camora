@@ -22,7 +22,7 @@ Camora is an Android app that turns a phone into a small video hub for your own 
 ## Type
 
 - Android app in Kotlin with Jetpack Compose, one Gradle module (`:app`), Gradle Kotlin DSL and a version catalog (`gradle/libs.versions.toml`).
-- minSdk 26, targetSdk 36, compileSdk 37, Java/Kotlin target 17. The Gradle wrapper pins the Gradle version.
+- minSdk 26, targetSdk 36, compileSdk 37.1, Java/Kotlin target 17. The Gradle wrapper pins the Gradle version.
 - Two flavors: `full` (adds Chromecast through Google Play services) and `foss` (no Google code, for F-Droid). Shared code goes in `app/src/main`; only the Chromecast code lives in `app/src/full`, with a stub in `app/src/foss`.
 - The application id is `app.ipcamhub`. Do not change it: it identifies the installed app and its data.
 - Helper tools in `tools/` are dependency-free Node scripts (Node 18+) plus one Python script that needs ffmpeg. The website in `site/` is generated from `assets/brand/` and `docs/PRIVACY.md`.
@@ -31,7 +31,7 @@ Camora is an Android app that turns a phone into a small video hub for your own 
 
 ## Run
 
-- Needs JDK 17 or newer and the Android SDK 36. `local.properties` (git-ignored) points to the SDK.
+- Needs JDK 17 or newer and the Android SDK platform 37.1. `local.properties` (git-ignored) points to the SDK.
 - Build a debug APK: `./gradlew assembleDebug` (use `gradlew.bat` on Windows). Output: `app/build/outputs/apk/<flavor>/debug/app-<flavor>-debug.apk`.
 - Install on a device or emulator: `adb install -r app/build/outputs/apk/full/debug/app-full-debug.apk`.
 - Test without real cameras: `docs/TESTING.md` explains the fake RTSP camera (`tools/dev/rtsp-test-server.js`), seeding cameras into a debug build and measuring streams.

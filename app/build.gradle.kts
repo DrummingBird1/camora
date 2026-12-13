@@ -17,7 +17,9 @@ val keystoreProps = keystoreFile?.let { file ->
 
 android {
     namespace = "app.ipcamhub"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 1 }
+    }
 
     defaultConfig {
         applicationId = "app.ipcamhub"

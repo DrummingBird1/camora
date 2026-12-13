@@ -53,7 +53,7 @@ const T = {
     hw: 'Requirements',
     hwText: 'Android 8.0 or newer. A capture card needs USB OTG (an adapter or a USB-C card). For long recordings use a USB-C hub with charging: a capture card and continuous encoding use a lot of battery.',
     build: 'Build from source',
-    buildText: 'You need JDK 17+ and the Android SDK 36.',
+    buildText: 'You need JDK 17+ and the Android SDK 37.1.',
     docs: 'Documentation',
     docList: [
       ['docs/ARCHITECTURE.md', 'How video flows from a source to recordings and viewers'],
@@ -103,7 +103,7 @@ const T = {
     hw: 'דרישות',
     hwText: 'Android 8.0 ומעלה. כרטיס לכידה צריך USB OTG (מתאם או כרטיס עם USB-C). להקלטות ארוכות כדאי מפצל USB-C עם טעינה: כרטיס לכידה וקידוד רציף צורכים הרבה סוללה.',
     build: 'בנייה מהקוד',
-    buildText: 'צריך JDK 17 ומעלה ו-Android SDK 36.',
+    buildText: 'צריך JDK 17 ומעלה ו-Android SDK 37.1.',
     docs: 'מסמכים',
     docList: [
       ['docs/ARCHITECTURE.md', 'איך הווידאו זורם מהמקור להקלטות ולצופים'],
@@ -153,7 +153,7 @@ const T = {
     hw: 'المتطلبات',
     hwText: 'أندرويد 8.0 أو أحدث. تحتاج بطاقة الالتقاط إلى USB OTG. للتسجيلات الطويلة استخدم موزع USB-C مع الشحن.',
     build: 'البناء من المصدر',
-    buildText: 'تحتاج JDK 17 أو أحدث و-Android SDK 36.',
+    buildText: 'تحتاج JDK 17 أو أحدث و-Android SDK 37.1.',
     docs: 'التوثيق',
     docList: [
       ['docs/ARCHITECTURE.md', 'كيف ينتقل الفيديو من المصدر إلى التسجيلات والمشاهدين'],
@@ -203,7 +203,7 @@ const T = {
     hw: 'Требования',
     hwText: 'Android 8.0 или новее. Для карты захвата нужен USB OTG. Для долгой записи используйте USB-C хаб с зарядкой.',
     build: 'Сборка из исходников',
-    buildText: 'Нужны JDK 17+ и Android SDK 36.',
+    buildText: 'Нужны JDK 17+ и Android SDK 37.1.',
     docs: 'Документация',
     docList: [
       ['docs/ARCHITECTURE.md', 'Как видео идёт от источника к записям и зрителям'],
@@ -253,7 +253,7 @@ const T = {
     hw: 'Requisitos',
     hwText: 'Android 8.0 o posterior. La capturadora necesita USB OTG. Para grabaciones largas usa un hub USB-C con carga.',
     build: 'Compilar desde el código',
-    buildText: 'Necesitas JDK 17+ y Android SDK 36.',
+    buildText: 'Necesitas JDK 17+ y Android SDK 37.1.',
     docs: 'Documentación',
     docList: [
       ['docs/ARCHITECTURE.md', 'Cómo fluye el vídeo de la fuente a grabaciones y espectadores'],
@@ -303,7 +303,7 @@ const T = {
     hw: 'Prérequis',
     hwText: 'Android 8.0 ou plus récent. Une carte de capture nécessite l’USB OTG. Pour les longs enregistrements, utilisez un hub USB-C avec charge.',
     build: 'Compiler depuis les sources',
-    buildText: 'Il faut JDK 17+ et le SDK Android 36.',
+    buildText: 'Il faut JDK 17+ et le SDK Android 37.1.',
     docs: 'Documentation',
     docList: [
       ['docs/ARCHITECTURE.md', 'Comment la vidéo va de la source aux enregistrements et aux spectateurs'],
@@ -353,7 +353,7 @@ const T = {
     hw: 'Voraussetzungen',
     hwText: 'Android 8.0 oder neuer. Eine Capture-Karte braucht USB OTG. Für lange Aufnahmen einen USB-C-Hub mit Ladefunktion nutzen.',
     build: 'Aus dem Quellcode bauen',
-    buildText: 'Du brauchst JDK 17+ und das Android SDK 36.',
+    buildText: 'Du brauchst JDK 17+ und das Android SDK 37.1.',
     docs: 'Dokumentation',
     docList: [
       ['docs/ARCHITECTURE.md', 'Wie das Video von der Quelle zu Aufnahmen und Zuschauern fließt'],
@@ -403,7 +403,7 @@ const T = {
     hw: 'Requisitos',
     hwText: 'Android 8.0 ou mais recente. A placa de captura precisa de USB OTG. Para gravações longas use um hub USB-C com carregamento.',
     build: 'Compilar a partir do código',
-    buildText: 'Você precisa do JDK 17+ e do Android SDK 36.',
+    buildText: 'Você precisa do JDK 17+ e do Android SDK 37.1.',
     docs: 'Documentação',
     docList: [
       ['docs/ARCHITECTURE.md', 'Como o vídeo vai da fonte às gravações e espectadores'],
