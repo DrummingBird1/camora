@@ -96,3 +96,5 @@ Relatos de bugs, ideias e pull requests são bem-vindos. Leia o CONTRIBUTING.md 
 ## 📄 Licença
 
 Apache License 2.0. Componentes de terceiros e suas licenças estão no app (Configurações, Ferramentas, Licenças de código aberto).
+
+Made by Solvaris · [More games, extensions and tools](https://solvaris-website.vercel.app)

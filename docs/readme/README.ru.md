@@ -96,3 +96,5 @@ Camora бесплатна и с открытым кодом. Если она в�
 ## 📄 Лицензия
 
 Apache License 2.0. Сторонние компоненты и их лицензии перечислены в приложении (Настройки, Инструменты, Лицензии открытого ПО).
+
+Made by Solvaris · [More games, extensions and tools](https://solvaris-website.vercel.app)
