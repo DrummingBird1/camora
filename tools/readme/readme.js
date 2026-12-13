@@ -303,7 +303,7 @@ const T = {
     hw: 'Prérequis',
     hwText: 'Android 8.0 ou plus récent. Une carte de capture nécessite l’USB OTG. Pour les longs enregistrements, utilisez un hub USB-C avec charge.',
     build: 'Compiler depuis les sources',
-    buildText: 'Il faut JDK 17+ et le SDK Android 36.',
+    buildText: 'Il faut JDK 17+ et le SDK Android 37.1.',
     docs: 'Documentation',
     docList: [
       ['docs/ARCHITECTURE.md', 'Comment la vidéo va de la source aux enregistrements et aux spectateurs'],

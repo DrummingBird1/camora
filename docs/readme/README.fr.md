@@ -58,7 +58,7 @@ Android 8.0 ou plus récent. Une carte de capture nécessite l’USB OTG. Pour l
 
 ## 🛠️ Compiler depuis les sources
 
-Il faut JDK 17+ et le SDK Android 36.
+Il faut JDK 17+ et le SDK Android 37.1.
 
 ```bash
 git clone https://github.com/DrummingBird1/camora.git
