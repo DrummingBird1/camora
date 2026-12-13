@@ -58,7 +58,7 @@ Android 8.0 or newer. A capture card needs USB OTG (an adapter or a USB-C card).
 
 ## 🛠️ Build from source
 
-You need JDK 17+ and the Android SDK 36.
+You need JDK 17+ and the Android SDK 37.1.
 
 ```bash
 git clone https://github.com/DrummingBird1/camora.git

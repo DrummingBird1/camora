@@ -58,7 +58,7 @@ Android 8.0 или новее. Для карты захвата нужен USB O
 
 ## 🛠️ Сборка из исходников
 
-Нужны JDK 17+ и Android SDK 36.
+Нужны JDK 17+ и Android SDK 37.1.
 
 ```bash
 git clone https://github.com/DrummingBird1/camora.git
