@@ -518,8 +518,8 @@ ${t.contributeText}
 ${t.licenseText}
 
 ${lang === 'he'
-  ? 'נוצר על ידי Solvaris · [עוד משחקים, תוספים וכלים](https://solvaris-website.vercel.app/he/)'
-  : 'Made by Solvaris · [More games, extensions and tools](https://solvaris-website.vercel.app)'}
+  ? 'נוצר על ידי Solvaris · [עוד משחקים, תוספים וכלים](https://solvaris-website.pages.dev/he/)'
+  : 'Made by Solvaris · [More games, extensions and tools](https://solvaris-website.pages.dev)'}
 ${dirClose}`;
 }
 
