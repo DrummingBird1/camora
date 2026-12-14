@@ -97,4 +97,4 @@ Fehlerberichte, Ideen und Pull Requests sind willkommen. Bitte zuerst CONTRIBUTI
 
 Apache License 2.0. Fremdkomponenten und ihre Lizenzen stehen in der App (Einstellungen, Werkzeuge, Open-Source-Lizenzen).
 
-Made by Solvaris · [More games, extensions and tools](https://solvaris-website.vercel.app)
+Made by Solvaris · [More games, extensions and tools](https://solvaris-website.pages.dev)

@@ -113,8 +113,8 @@ function page({ lang, dir, title, body, base }) {
 <nav><a href="${home}">${t.home}</a><a href="${priv}">${t.privacy}</a><a href="${other.href}">${other.label}</a></nav></header>
 ${body}
 <footer>© ${new Date().getFullYear()} ${esc(brand.name)} · ${lang === 'he'
-  ? 'נוצר על ידי Solvaris · <a href="https://solvaris-website.vercel.app/he/">עוד משחקים, תוספים וכלים</a>'
-  : 'Made by Solvaris · <a href="https://solvaris-website.vercel.app">More games, extensions and tools</a>'}</footer>
+  ? 'נוצר על ידי Solvaris · <a href="https://solvaris-website.pages.dev/he/">עוד משחקים, תוספים וכלים</a>'
+  : 'Made by Solvaris · <a href="https://solvaris-website.pages.dev">More games, extensions and tools</a>'}</footer>
 </main>${analytics}</body></html>
 `;
 }

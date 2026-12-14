@@ -103,6 +103,6 @@ Camora חינמית ובקוד פתוח. אם היא עוזרת לך, אפשר �
 
 Apache License 2.0. הרכיבים של צד שלישי והרישיונות שלהם מופיעים באפליקציה (הגדרות, כלים, רישיונות קוד פתוח).
 
-נוצר על ידי Solvaris · [עוד משחקים, תוספים וכלים](https://solvaris-website.vercel.app/he/)
+נוצר על ידי Solvaris · [עוד משחקים, תוספים וכלים](https://solvaris-website.pages.dev/he/)
 
 </div>

@@ -97,4 +97,4 @@ Rapports de bugs, idées et pull requests sont les bienvenus. Lisez d’abord CO
 
 Apache License 2.0. Les composants tiers et leurs licences sont listés dans l’appli (Réglages, Outils, Licences open source).
 
-Made by Solvaris · [More games, extensions and tools](https://solvaris-website.vercel.app)
+Made by Solvaris · [More games, extensions and tools](https://solvaris-website.pages.dev)
