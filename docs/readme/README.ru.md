@@ -5,7 +5,7 @@
   <a href="../../LICENSE"><img alt="License" src="https://img.shields.io/badge/license-Apache%202.0-B8A4FF?style=flat-square"></a>
   <img alt="Android 8.0+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white">
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
-  <a href="https://github.com/DrummingBird1/camora/actions"><img alt="Build" src="https://github.com/DrummingBird1/camora/actions/workflows/android.yml/badge.svg"></a>
+  <a href="https://github.com/solvaris-studio/camora/actions"><img alt="Build" src="https://github.com/solvaris-studio/camora/actions/workflows/android.yml/badge.svg"></a>
 
 <a href="../../README.md">English</a> · <a href="../../docs/readme/README.he.md">עברית</a> · <a href="../../docs/readme/README.ar.md">العربية</a> · <b>Русский</b> · <a href="../../docs/readme/README.es.md">Español</a> · <a href="../../docs/readme/README.fr.md">Français</a> · <a href="../../docs/readme/README.de.md">Deutsch</a> · <a href="../../docs/readme/README.pt.md">Português</a>
 
@@ -39,9 +39,9 @@ _Camora создана с помощью ИИ и прошла ревью раз�
 
 Скоро в Google Play. А пока можно собрать из исходников (ниже).
 
-**[Скачать APK напрямую (не из Google Play)](https://github.com/DrummingBird1/camora/releases/download/v1.0.0/camora-1.0.0.apk)** — версия 1.0.0, из [GitHub Releases](https://github.com/DrummingBird1/camora/releases/tag/v1.0.0). Сначала разрешите на устройстве установку из неизвестных источников.
+**[Скачать APK напрямую (не из Google Play)](https://github.com/solvaris-studio/camora/releases/download/v1.0.0/camora-1.0.0.apk)** — версия 1.0.0, из [GitHub Releases](https://github.com/solvaris-studio/camora/releases/tag/v1.0.0). Сначала разрешите на устройстве установку из неизвестных источников.
 
-**Сайт:** https://drummingbird1.github.io/camora/
+**Сайт:** https://solvaris-studio.github.io/camora/
 
 ## 📺 Просмотр на других экранах
 
@@ -61,7 +61,7 @@ Android 8.0 или новее. Для карты захвата нужен USB O
 Нужны JDK 17+ и Android SDK 37.1.
 
 ```bash
-git clone https://github.com/DrummingBird1/camora.git
+git clone https://github.com/solvaris-studio/camora.git
 cd camora
 ./gradlew assembleDebug
 adb install -r app/build/outputs/apk/full/debug/app-full-debug.apk
@@ -76,7 +76,7 @@ adb install -r app/build/outputs/apk/full/debug/app-full-debug.apk
 
 ## 🔒 Приватность
 
-В Camora нет аккаунта, рекламы и аналитики, и она ничего не отправляет разработчику, если вы сами не выберете «Отправить отзыв». [Политика конфиденциальности](https://drummingbird1.github.io/camora/privacy.html)
+В Camora нет аккаунта, рекламы и аналитики, и она ничего не отправляет разработчику, если вы сами не выберете «Отправить отзыв». [Политика конфиденциальности](https://solvaris-studio.github.io/camora/privacy.html)
 
 ## 💜 Поддержать проект
 

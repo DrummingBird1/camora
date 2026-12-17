@@ -138,9 +138,9 @@ const features = {
   ],
 };
 
-const RELEASE_URL = 'https://github.com/DrummingBird1/camora/releases/tag/v1.0.0';
-const APK_URL = 'https://github.com/DrummingBird1/camora/releases/download/v1.0.0/camora-1.0.0.apk';
-const CHECKSUMS_URL = 'https://github.com/DrummingBird1/camora/releases/download/v1.0.0/SHA256SUMS.txt';
+const RELEASE_URL = 'https://github.com/solvaris-studio/camora/releases/tag/v1.0.0';
+const APK_URL = 'https://github.com/solvaris-studio/camora/releases/download/v1.0.0/camora-1.0.0.apk';
+const CHECKSUMS_URL = 'https://github.com/solvaris-studio/camora/releases/download/v1.0.0/SHA256SUMS.txt';
 
 function landing(lang) {
   const he = lang === 'he';
@@ -156,7 +156,7 @@ ${shotsHtml ? `<div class="shots">${shotsHtml}</div>` : ''}
 ${(brand.donate || []).length ? `<section class="support"><h2>${he ? 'תמיכה בפרויקט' : 'Support the project'}</h2>
 <p>${he ? `${esc(brand.name)} חינמית ובקוד פתוח. אם היא עוזרת לך, אפשר לתמוך בפיתוח:` : `${esc(brand.name)} is free and open source. If it is useful to you, you can support its development:`}</p>
 <div class="donate">${brand.donate.map((d) => `<a class="btn" style="background:#${d.color};color:${d.logoColor === 'black' ? '#1B1B22' : '#fff'}" href="${esc(d.url)}">${esc(d.name)}</a>`).join('')}</div></section>` : ''}
-<p><a href="https://github.com/DrummingBird1/camora">${he ? 'קוד המקור בגיטהב' : 'Source code on GitHub'}</a></p>`;
+<p><a href="https://github.com/solvaris-studio/camora">${he ? 'קוד המקור בגיטהב' : 'Source code on GitHub'}</a></p>`;
   return page({ lang, dir: he ? 'rtl' : 'ltr', title: brand.name, body, base });
 }
 

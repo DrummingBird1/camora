@@ -5,7 +5,7 @@
   <a href="../../LICENSE"><img alt="License" src="https://img.shields.io/badge/license-Apache%202.0-B8A4FF?style=flat-square"></a>
   <img alt="Android 8.0+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white">
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
-  <a href="https://github.com/DrummingBird1/camora/actions"><img alt="Build" src="https://github.com/DrummingBird1/camora/actions/workflows/android.yml/badge.svg"></a>
+  <a href="https://github.com/solvaris-studio/camora/actions"><img alt="Build" src="https://github.com/solvaris-studio/camora/actions/workflows/android.yml/badge.svg"></a>
 
 <a href="../../README.md">English</a> · <a href="../../docs/readme/README.he.md">עברית</a> · <a href="../../docs/readme/README.ar.md">العربية</a> · <a href="../../docs/readme/README.ru.md">Русский</a> · <a href="../../docs/readme/README.es.md">Español</a> · <a href="../../docs/readme/README.fr.md">Français</a> · <a href="../../docs/readme/README.de.md">Deutsch</a> · <b>Português</b>
 
@@ -39,9 +39,9 @@ _Camora foi criado com a ajuda de IA e revisado pelo desenvolvedor._
 
 Em breve no Google Play. Até lá você pode compilar a partir do código (abaixo).
 
-**[Baixar o APK (direto, não Google Play)](https://github.com/DrummingBird1/camora/releases/download/v1.0.0/camora-1.0.0.apk)** — versão 1.0.0, do [GitHub Releases](https://github.com/DrummingBird1/camora/releases/tag/v1.0.0). Permita antes a instalação de fontes desconhecidas no seu dispositivo.
+**[Baixar o APK (direto, não Google Play)](https://github.com/solvaris-studio/camora/releases/download/v1.0.0/camora-1.0.0.apk)** — versão 1.0.0, do [GitHub Releases](https://github.com/solvaris-studio/camora/releases/tag/v1.0.0). Permita antes a instalação de fontes desconhecidas no seu dispositivo.
 
-**Site:** https://drummingbird1.github.io/camora/
+**Site:** https://solvaris-studio.github.io/camora/
 
 ## 📺 Assistir em outras telas
 
@@ -61,7 +61,7 @@ Android 8.0 ou mais recente. A placa de captura precisa de USB OTG. Para gravaç
 Você precisa do JDK 17+ e do Android SDK 37.1.
 
 ```bash
-git clone https://github.com/DrummingBird1/camora.git
+git clone https://github.com/solvaris-studio/camora.git
 cd camora
 ./gradlew assembleDebug
 adb install -r app/build/outputs/apk/full/debug/app-full-debug.apk
@@ -76,7 +76,7 @@ adb install -r app/build/outputs/apk/full/debug/app-full-debug.apk
 
 ## 🔒 Privacidade
 
-Camora não tem conta, anúncios nem análises, e não envia nada ao desenvolvedor, a menos que você escolha “Enviar feedback”. [Política de privacidade](https://drummingbird1.github.io/camora/privacy.html)
+Camora não tem conta, anúncios nem análises, e não envia nada ao desenvolvedor, a menos que você escolha “Enviar feedback”. [Política de privacidade](https://solvaris-studio.github.io/camora/privacy.html)
 
 ## 💜 Apoie o projeto
 

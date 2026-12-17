@@ -4,9 +4,9 @@ import java.util.Locale
 
 /** Public pages about the app. Keep in step with assets/brand/brand.json. */
 object Links {
-    const val WEBSITE = "https://drummingbird1.github.io/camora/"
-    const val SOURCE = "https://github.com/DrummingBird1/camora"
-    const val ISSUES = "https://github.com/DrummingBird1/camora/issues"
+    const val WEBSITE = "https://solvaris-studio.github.io/camora/"
+    const val SOURCE = "https://github.com/solvaris-studio/camora"
+    const val ISSUES = "https://github.com/solvaris-studio/camora/issues"
 
     /** Name and address of each donation page. */
     val DONATE = listOf(

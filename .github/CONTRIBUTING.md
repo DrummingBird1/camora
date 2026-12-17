@@ -16,7 +16,7 @@ and helps fix what does not work.
 ## Suggesting a feature or asking a question
 
 Open an issue with the **Feature request** template and describe the problem you want solved. For
-questions and setup help, use [Discussions](https://github.com/DrummingBird1/camora/discussions).
+questions and setup help, use [Discussions](https://github.com/solvaris-studio/camora/discussions).
 
 ## Translations
 

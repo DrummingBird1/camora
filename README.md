@@ -5,7 +5,7 @@
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-Apache%202.0-B8A4FF?style=flat-square"></a>
   <img alt="Android 8.0+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white">
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
-  <a href="https://github.com/DrummingBird1/camora/actions"><img alt="Build" src="https://github.com/DrummingBird1/camora/actions/workflows/android.yml/badge.svg"></a>
+  <a href="https://github.com/solvaris-studio/camora/actions"><img alt="Build" src="https://github.com/solvaris-studio/camora/actions/workflows/android.yml/badge.svg"></a>
 
 <b>English</b> · <a href="docs/readme/README.he.md">עברית</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.ru.md">Русский</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.pt.md">Português</a>
 
@@ -39,9 +39,9 @@ _Camora was built with the help of AI and reviewed by the developer._
 
 Coming soon to Google Play. Until then you can build it from source (below).
 
-**[Download the APK (direct, not Google Play)](https://github.com/DrummingBird1/camora/releases/download/v1.0.0/camora-1.0.0.apk)** — version 1.0.0, from [GitHub Releases](https://github.com/DrummingBird1/camora/releases/tag/v1.0.0). Allow installing from unknown sources on your device first.
+**[Download the APK (direct, not Google Play)](https://github.com/solvaris-studio/camora/releases/download/v1.0.0/camora-1.0.0.apk)** — version 1.0.0, from [GitHub Releases](https://github.com/solvaris-studio/camora/releases/tag/v1.0.0). Allow installing from unknown sources on your device first.
 
-**Website:** https://drummingbird1.github.io/camora/
+**Website:** https://solvaris-studio.github.io/camora/
 
 ## 📺 Watching on other screens
 
@@ -61,7 +61,7 @@ Android 8.0 or newer. A capture card needs USB OTG (an adapter or a USB-C card).
 You need JDK 17+ and the Android SDK 37.1.
 
 ```bash
-git clone https://github.com/DrummingBird1/camora.git
+git clone https://github.com/solvaris-studio/camora.git
 cd camora
 ./gradlew assembleDebug
 adb install -r app/build/outputs/apk/full/debug/app-full-debug.apk
@@ -76,7 +76,7 @@ adb install -r app/build/outputs/apk/full/debug/app-full-debug.apk
 
 ## 🔒 Privacy
 
-Camora has no account, no ads and no analytics, and sends nothing to its developer unless you choose Send feedback. [Read the privacy policy](https://drummingbird1.github.io/camora/privacy.html)
+Camora has no account, no ads and no analytics, and sends nothing to its developer unless you choose Send feedback. [Read the privacy policy](https://solvaris-studio.github.io/camora/privacy.html)
 
 ## 💜 Support the project
 
